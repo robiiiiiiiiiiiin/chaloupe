@@ -1,0 +1,32 @@
+---
+layout: layout.njk
+title: Homepage
+---
+<div class="flex flex-col gap-x-4 gap-y-8 flex-wrap overflow-auto py-4">
+
+    <div class="password-asker w-full max-w-[420px] mx-auto border">
+        <form id="password-form" class="flex flex-col items-center gap-4 px-2 py-4">
+            <input type="text" placeholder="password" id="password" name="password" class="border border-[#666] px-1 py-0.5" />
+            <input type="submit" value="Submit" class="font-mono bg-[#444] px-1 py-0.5">
+            <div class="wrong-password hidden">Wrong password</div>
+        </form>
+    </div>
+    
+    <div class="password-hidden hidden">
+        
+    </div>
+
+</div>
+
+<script>
+    const formMachin = document.getElementById("password-form")
+    formMachin.addEventListener("submit", (e) => {
+        e.preventDefault()
+        if (formMachin.querySelector("#password").value.toLowerCase() == "j'aimerais rentrer chez moi") {
+            document.querySelector(".password-asker").classList.add("hidden")
+            document.querySelector(".password-hidden").classList.remove("hidden")
+        } else {
+            document.querySelector(".wrong-password").classList.remove("hidden")
+        }
+    })
+</script>
