@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Homepage - chaloupe</title>
+        <link rel="stylesheet" href="/bundle.css">
+        <meta name="description" content="❊ helloo :) ❊">
+
+        <link rel="icon" type="image/png" href="/_public/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/_public/favicon.svg" />
+        <link rel="shortcut icon" href="/_public/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/_public/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-title" content="chaloupe" />
+        <link rel="manifest" href="/_public/site.webmanifest" />
+
+        <meta property="og:title" content="chaloupe">
+        <meta property="og:description" content="❊ helloo :) ❊">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="https://chaloupe.net/_public/chaloupe_opengraph.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:type" content="image/jpeg">
+        <meta name="twitter:title" content="chaloupe">
+        <meta name="twitter:description" content="❊ helloo :) ❊">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:image" content="https://chaloupe.net/_public/chaloupe_opengraph.png">
+    </head>
+
+    <body class="relative bg-black py-15 px-3 font-body text-white leading-[1.3]">
+        <div class="fixed top-0 left-0 w-full h-full bg-[url(/_public/img/background_stars.jpg)] bg-repeat bg-size-[500px] brightness-[0.7] contrast-[1.15]"></div>
+
+        <div class="relative max-w-[1000px] mx-auto">
+
+            <div class="flex flex-col gap-x-4 gap-y-8 flex-wrap overflow-auto py-4">
+
+    <div class="password-asker w-full max-w-[420px] mx-auto border">
+        <form id="password-form" class="flex flex-col items-center gap-4 px-2 py-4">
+            <input type="text" placeholder="password" id="password" name="password" class="border border-[#666] px-1 py-0.5" />
+            <input type="submit" value="Submit" class="font-mono bg-[#444] px-1 py-0.5">
+            <div class="wrong-password hidden">Wrong password</div>
+        </form>
+    </div>
+    
+    <div class="password-hidden hidden">
+        
+    </div>
+
+</div>
+ 
+<script>
+    const formMachin = document.getElementById("password-form")
+    formMachin.addEventListener("submit", (e) => {
+        e.preventDefault()
+        if (formMachin.querySelector("#password").value.toLowerCase() == "j'aimerais rentrer chez moi") {
+            document.querySelector(".password-asker").classList.add("hidden")
+            document.querySelector(".password-hidden").classList.remove("hidden")
+        } else {
+            document.querySelector(".wrong-password").classList.remove("hidden")
+        }
+    })
+</script>
+
+
+        </div>
+        
+        <!-- Bundled JavaScript (includes  and all other modules) -->
+        <script src="/js/bundle.js"></script>
+    </body>
+
+</html>
