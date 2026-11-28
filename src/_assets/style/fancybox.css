@@ -13,3 +13,25 @@ body .fancybox__container .f-button::after {
 body .fancybox__container .f-button svg {
     display: none;
 }
+
+body .fancybox__thumbs {
+    display: none;
+}
+
+body .is-horizontal .f-button.is-arrow.is-prev,
+body .is-horizontal .f-button.is-arrow.is-next {
+    top: 87%;
+}
+
+body .is-horizontal .f-button.is-arrow.is-prev::after {
+    content: "< previous";
+    white-space: nowrap;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+}
+body .is-horizontal .f-button.is-arrow.is-next::after {
+    content: "next >";
+    white-space: nowrap;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+}
