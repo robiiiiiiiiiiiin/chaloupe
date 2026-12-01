@@ -57,7 +57,7 @@
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-3.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-3.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-3.jpg" class="">
-        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-3.jpg" class="">
+        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-3-corrupted.png" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-4.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-4.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-4.jpg" class="">
@@ -66,18 +66,40 @@
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-5.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-5.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-5.jpg" class="">
-        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-6.jpg" class="">
+        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-6-corrupted.png" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-6.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-6.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-6.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-7.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-7.jpg" class="">
+        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-7-corrupted.png" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-7.jpg" class="">
-        <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-7.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-8.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-8.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-8.jpg" class="">
         <img data-fancybox="videosurveillance" src="/_public/img/videosurveillance-8.jpg" class="">
+
+        
+        <div class="relative box w-fit h-fit max-w-[calc(100vw_-_1.5rem)] sm:max-w-box-1 border border-[#78727e] rounded-b-md rounded-r-md bg-[#030303] mt-[100px]">
+            <h2 class="absolute bottom-full mb-[1px] left-[-2px] w-fit text-[15px] pt-[2px] pb-[4px] px-[10px] bg-[#544b5c] rounded-t-full rounded-r-full">04:53 - Message de Mia</h2>
+            <div class="markdown-wrapper overflow-y-auto p-3 text-[0.9375rem] ">
+                
+            <p class="font-mono">Heuuuuuuuu oscour les images sont trop cheloues,
+                j’ai passé la nuit à les scruter et j’ai trouvé <strong>trois messages</strong> dispersés dans la maison… (j’aurais pas pensé que l’esprit qui hante la Chaloupe utilise Google Maps par contre mdr).
+                
+                Aussi j’ai demandé à Jad et Anca d’analyser les fichiers de la caméra à un niveau plus deep informatiquement et ils ont trouvé un truc. Ils ont inversé le spectrogramme de masse de l’audio des caméras en modifiant le format… enfin bref j’ai rien capté, mais quelque chose a essayé de nous communiquer un truc en tout cas.
+                
+                De nouveau, paranoïa maximum, j’ai mis un mot de passe pour accéder à ce que Jad et Anca ont trouvé hihi… le mot de passe c’est juste les <strong>trois messages</strong> laissés par notre pote fantôme 
+            </p>
+        
+        <form id="password-form-2" class="flex flex-col items-center gap-4 px-2 py-4 mt-4">
+            <input type="text" placeholder="password" id="password-2" name="password-2" class="border border-[#666] px-1 py-0.5" />
+            <input type="submit" value="Submit" class="font-mono bg-[#444] px-1 py-0.5">
+            <div class="wrong-password-2 hidden">Wrong password</div>
+        </form>
+        
+            </div>
+        </div>
         
     </div>
 
@@ -92,6 +114,15 @@
             document.querySelector(".password-hidden").classList.remove("hidden")
         } else {
             document.querySelector(".wrong-password").classList.remove("hidden")
+        }
+    })
+    const form2 = document.getElementById("password-form-2")
+    form2.addEventListener("submit", (e) => {
+        e.preventDefault()
+        if (form2.querySelector("#password-2").value.toLowerCase() == "temp") {
+            window.location.href = "/2kwpyd";
+        } else {
+            document.querySelector(".wrong-password-2").classList.remove("hidden")
         }
     })
 </script>
