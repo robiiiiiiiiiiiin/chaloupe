@@ -82,7 +82,7 @@ title: Homepage
     const form2 = document.getElementById("password-form-2")
     form2.addEventListener("submit", (e) => {
         e.preventDefault()
-        if (form2.querySelector("#password-2").value.toLowerCase() == "temp") {
+        if (form2.querySelector("#password-2").value.toLowerCase().replace("à", "a") == "aidez-les a me retrouver") {
             window.location.href = "/2kwpyd";
         } else {
             document.querySelector(".wrong-password-2").classList.remove("hidden")

@@ -1,0 +1,59 @@
+---
+layout: layout.njk
+title: Homepage
+---
+<div class="flex flex-col gap-x-4 gap-y-8 flex-wrap overflow-auto py-4">
+    
+    <div class="flex flex-col gap-5">
+
+        {% box_1 "06:57 - Message de Mia", "mt-[100px]" %}
+            <p class="font-mono">
+                Ok, pour cette étape je mets qu'une partie des infos en ligne parce que c'est trop sensible.
+                Dans le message caché des aliens, Jad a trouvé un sous-message caché qui donne encore plus d'infos.
+
+                Tu trouveras une carte qui nous a été transmise par les aliens dans la chambre de Jad.
+                Cette carte indique les chemins possibles pour que les aliens viennent sur terre.
+                Les aliens nous ont indiqué certaines contraintes qui sont les suivantes:
+            </p>
+
+            <ol class="font-mono">
+                <li>Iels doivent forcément passer par Onix8 pour se ravitailler</li>
+                <li>Iels ne peuvent pas revenir en arrière, sous-peine de ne pas avoir assez de carburant</li>
+                <li>Iels doivent toujours passer par une planète tellurique après être passé par une planète gazeuse et inversément</li>
+                <li>Iels doivent profiter de la gravité des planètes pour se propulser, donc iels doivent alterner entre les allés vers le haut et vers le bas</li>
+            </ol>
+
+            <p class="font-mono">
+                Il y a surement plusieurs trajets possible, mais à cause de micro interférences des planètes, les aliens ne vont pas forcément arriver au même endroit, même si leur 4 conditions sont remplies.
+
+                On a un outil de test sur l'ordi de Jad qui est branché au projecteur dans sa chambre. En saisissant les coordonnées du trajet, on obtient une visualisation du système solaire d'arrivée.
+                Heureusement, notre amie fantôme nous a laissé un petit indice sur à quoi est sensé ressembler le système solaire d'arrivée.
+
+                Une fois que tu auras trouvé les bonnes coordonnées du trajet pour arriver au bon système solaire d'arrivée, envoies les coordonnées du trajet au alien...
+                
+                ... mais ATTENTION, tu n'as qu'un seul essai!!!
+                Donc sois sûr·ex des coordonnées du trajet avant de les envoyer aux aliens
+
+                <form id="password-form" class="flex flex-col items-center gap-4 px-2 py-4 mt-4">
+                    <input type="text" placeholder="coordonnées" id="password" name="password" class="border border-[#666] px-1 py-0.5 uppercase" />
+                    <div class="text-[#999999] text-[15px]">exemple:<br>A1 B2 C3 D4 E5 F6 G7 H8 I9</div>
+                    <input type="submit" value="Envoyer les coordonnées aux aliens" class="font-mono bg-[#770022] px-2 py-1 whitespace-break-spaces">
+                </form>
+            </p>
+        {% endbox_1 %}
+        
+    </div>
+
+</div>
+ 
+<script>
+    const formMachin = document.getElementById("password-form")
+    formMachin.addEventListener("submit", (e) => {
+        e.preventDefault()
+        if (formMachin.querySelector("#password").value.toLowerCase() == "true") {
+            window.location.href = "/4niw";
+        } else {
+            window.location.href = "/4tsol";
+        }
+    })
+</script>
