@@ -69,10 +69,19 @@ title: Homepage
 </div>
  
 <script>
+    function normalizeString(str) {
+    return str
+        .toLowerCase()
+        .trim()
+        .normalize("NFC")
+        .replace(/[’‘]/g, "'")
+        .replace(/\s+/g, " ");
+    
+    }
     const formMachin = document.getElementById("password-form")
     formMachin.addEventListener("submit", (e) => {
         e.preventDefault()
-        if (formMachin.querySelector("#password").value.toLowerCase() == "j'aimerais rentrer chez moi") {
+        if (normalizeString(formMachin.querySelector("#password").value) == "j'aimerais rentrer chez moi") {
             document.querySelector(".password-asker").classList.add("hidden")
             document.querySelector(".password-hidden").classList.remove("hidden")
         } else {
