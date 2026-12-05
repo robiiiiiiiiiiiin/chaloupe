@@ -28,7 +28,7 @@ title: Homepage
                 Il y a surement plusieurs trajets possible, mais à cause de micro interférences des planètes, les aliens ne vont pas forcément arriver au même endroit, même si leurs 3 conditions sont remplies.
 
                 On a un outil de test sur l'ordi de Jad qui est branché au projecteur dans sa chambre. En saisissant les coordonnées d'un trajet, on obtient une visualisation du système solaire d'arrivée.
-                Heureusement, notre amie fantôme nous a laissé un petit indice sur à quoi est sensé ressembler le système solaire d'arrivée.
+                Donc quand tu tappes les bonnes coordonnées, c'est sensé afficher notre système solaire.
 
                 Une fois que tu auras trouvé les bonnes coordonnées du trajet pour arriver au bon système solaire d'arrivée, envoies les coordonnées du trajet au alien...
                 
@@ -51,7 +51,7 @@ title: Homepage
     const formMachin = document.getElementById("password-form")
     formMachin.addEventListener("submit", (e) => {
         e.preventDefault()
-        if (formMachin.querySelector("#password").value.toLowerCase() == "true") {
+        if (formMachin.querySelector("#password").value.toLowerCase() == "A2 B7 C2 D5 E2 F7 G5 H6 I2") {
             window.location.href = "/4niw";
         } else {
             window.location.href = "/4tsol";
